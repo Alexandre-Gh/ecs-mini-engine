@@ -1,0 +1,22 @@
+{
+    "Position": {
+        "x": 700.0,
+        "y": 500.0
+    },
+    "Hitbox": {
+        "x": -10,
+        "y": -32,
+        "w": 20,
+        "h": 64
+    },
+    "Drawable": {
+        "sprite": "slider_handle",
+        "center": true
+    },
+    "Script": {
+        "name": "libSlider"
+    },
+    "Tag": {
+        "value": "bgm_volume"
+    }
+}

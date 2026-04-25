@@ -1,0 +1,16 @@
+{
+  "name": "Menu",
+  "entities": [
+    { "prefab": "background" },
+    { "prefab": "image" },
+    { "prefab": "button_play" },
+    { "prefab": "button_quit" },
+    { "prefab": "button_goto",
+      "components": {
+        "Tag": { "value": "option" },
+        "Hitbox": { "w": 100 },
+        "Position": { "y": 800 }
+      }
+    }
+  ]
+}

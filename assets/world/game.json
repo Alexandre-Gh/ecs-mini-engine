@@ -1,0 +1,282 @@
+{
+  "name": "Game",
+  "unit_metric": 64,
+  "entities": [
+    {
+      "prefab": "image_extendable",
+      "components": {
+        "Position": { "x": 0, "y": 0 },
+        "Drawable": { "sprite": "sky", "center": false },
+        "Animation": { "w": 10000, "h": 1000 }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 5, "y": 11 },
+        "Drawable": { "sprite": "bush", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 26, "y": 11 },
+        "Drawable": { "sprite": "bush", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 35, "y": 10 },
+        "Drawable": { "sprite": "bush2", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 44, "y": 10 },
+        "Drawable": { "sprite": "bush", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 64, "y": 10 },
+        "Drawable": { "sprite": "bush", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 76, "y": 9 },
+        "Drawable": { "sprite": "bush", "center": false }
+      }
+    },
+    {
+      "prefab": "image",
+      "components": {
+        "Position": { "x": 87, "y": 9 },
+        "Drawable": { "sprite": "bush2", "center": false }
+      }
+    },
+    {
+      "_comment": "flagpole",
+      "prefab": "flag",
+      "components": {
+        "Position": { "x": 92, "y": 4 }
+      }
+    },
+    {
+      "_comment": "Floor 1",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 0, "y": 12 },
+        "Hitbox": { "x": 0, "y": 0, "w": 2000, "h": 100 },
+        "Animation": { "w": 2000, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 3",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 15, "y": 10 },
+        "Hitbox": { "x": 0, "y": 0, "w": 192, "h": 100 },
+        "Animation": { "w": 192, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 2",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 25, "y": 12 },
+        "Hitbox": { "x": 0, "y": 0, "w": 1000, "h": 100 },
+        "Animation": { "w": 1000, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 3",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 32, "y": 11 },
+        "Hitbox": { "x": 0, "y": 0, "w": 1000, "h": 100 },
+        "Animation": { "w": 1000, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 4",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 46, "y": 11 },
+        "Hitbox": { "x": 0, "y": 0, "w": 128, "h": 300 },
+        "Animation": { "w": 128, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 5",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 50, "y": 11 },
+        "Hitbox": { "x": 0, "y": 0, "w": 128, "h": 300 },
+        "Animation": { "w": 128, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 6",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 54, "y": 11 },
+        "Hitbox": { "x": 0, "y": 0, "w": 128, "h": 300 },
+        "Animation": { "w": 128, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 7",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 60, "y": 11 },
+        "Hitbox": { "x": 0, "y": 0, "w": 512, "h": 300 },
+        "Animation": { "w": 512, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 8",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 72, "y": 10 },
+        "Hitbox": { "x": 0, "y": 0, "w": 512, "h": 300 },
+        "Animation": { "w": 512, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Floor 9",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": 82, "y": 10 },
+        "Hitbox": { "x": 0, "y": 0, "w": 1024, "h": 300 },
+        "Animation": { "w": 1024, "h": 300 }
+      }
+    },
+    {
+      "_comment": "Wall at the beginning",
+      "prefab": "wall",
+      "components": {
+        "Position": { "x": -14, "y": 0 },
+        "Hitbox": { "x": 0, "y": 0, "w": 940, "h": 1000 },
+        "Animation": { "w": -940, "h": 1000
+        }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 14, "y": 11 }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 30, "y": 5 }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 40, "y": 5 }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 45, "y": 5 }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 65, "y": 5 }
+      }
+    },
+    {
+      "prefab": "goomba",
+      "components": {
+        "Position": { "x": 91, "y": 5 }
+      }
+    },
+    {
+      "prefab": "mario"
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 10, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 15, "y": 8 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 16, "y": 8 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 24, "y": 10 } }
+    }
+    ,
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 25, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 26, "y": 8 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 36, "y": 7 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 37, "y": 7 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 38, "y": 7 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 50, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 51, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 54, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 55, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 60, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 61, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 68, "y": 9 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 69, "y": 8 } }
+    },
+    {
+      "prefab": "coin",
+      "components": { "Position": { "x": 70, "y": 8 } }
+    }
+  ]
+}

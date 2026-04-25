@@ -1,0 +1,16 @@
+{
+    "name": "NAME_OF_THE_WORLD",    <------- This will also be the name in the Engine when you use "changeScene()"
+    "entities": [
+      {
+        "prefab": "NAME_OF_THE_PREFAB"   <------- Add this to add a prefab in the scene
+      },
+      {
+        "prefab": "NAME_OF_THE_PREFAB",
+        "components": {
+          "Position": { "x": 200, "y": 200 }    <------- You can override prefab components like this
+        }
+      }
+    ]
+}
+
+

@@ -1,0 +1,12 @@
+{
+    "Position": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "Parallax": {
+        "speed": 1
+    },
+    "Drawable": {
+        "sprite": "mario_menu_bg"
+    }
+}

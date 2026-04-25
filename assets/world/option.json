@@ -1,0 +1,88 @@
+{
+    "name": "Option",
+    "unit_metric": 50,
+    "entities": [
+      { "prefab": "background" },
+      { "prefab": "checkbox",
+        "components": {
+          "Tag": { "value": "motion_sickness" },
+          "Position": { "x": 3, "y": 4 }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 7, "y": 4 },
+          "Drawable": { "sprite": "motion_sickness_text", "center": true }
+        }
+      },
+      { "prefab": "checkbox",
+        "components": {
+          "Tag": { "value": "easy_mode" },
+          "Position": { "x": 3, "y": 6 }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 7, "y": 6 },
+          "Drawable": { "sprite": "easy_mode_text", "center": true }
+        }
+      },
+      { "prefab": "checkbox",
+        "components": {
+          "Tag": { "value": "visual_sensitivity" },
+          "Position": { "x": 3, "y": 8 }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 7, "y": 8 },
+          "Drawable": { "sprite": "visual_sensitivity_text", "center": true }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 3, "y": 10 },
+          "Drawable": { "sprite": "volume_slide_bg", "center": true }
+        }
+      },
+      { "prefab": "slider",
+        "components": {
+          "Tag": { "value": "bgm_volume" },
+          "Position": { "x": 2, "y": 10 }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 7, "y": 10 },
+          "Drawable": { "sprite": "music_text", "center": true }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 3, "y": 12 },
+          "Drawable": { "sprite": "volume_slide_bg", "center": true }
+        }
+      },
+      { "prefab": "slider",
+        "components": {
+          "Tag": { "value": "sfx_volume" },
+          "Position": { "x": 2, "y": 12 }
+        }
+      },
+      {
+        "prefab": "image",
+        "components": {
+          "Position": { "x": 7, "y": 12 },
+          "Drawable": { "sprite": "sound_text", "center": true }
+        }
+      },
+      { "prefab": "button_goto", "components": { "Tag": { "value": "menu" } } }
+    ]
+  }
+  

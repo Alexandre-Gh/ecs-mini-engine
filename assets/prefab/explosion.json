@@ -1,0 +1,16 @@
+{
+    "Position": {
+        "x": 0,
+        "y": 0
+    },
+    "Drawable": {
+        "sprite": "explosion",
+        "center": true
+    },
+    "Animation": {
+        "w": 64,
+        "h": 64,
+        "fps": 3,
+        "destroy": true
+    }
+}

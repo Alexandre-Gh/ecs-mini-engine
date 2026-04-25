@@ -1,0 +1,28 @@
+{
+    "Position": {
+        "x": 500.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": 0,
+        "y": 0
+    },
+    "Hitbox": {
+        "x": -50,
+        "y": -50,
+        "w": 100,
+        "h": 100
+    },
+    "Drawable": {
+        "sprite": "power_up"
+    },
+    "Animation": {
+        "w": 28,
+        "h": 28,
+        "fps": 6,
+        "destroy": false
+    },
+    "Tag": {
+        "value": "power"
+    }
+}

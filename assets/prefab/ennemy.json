@@ -1,0 +1,35 @@
+{
+    "Position": {
+        "x": 1000.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": -300.0,
+        "y": 0.0
+    },
+    "Hitbox": {
+        "x": -32,
+        "y": -64,
+        "w": 64,
+        "h": 128
+    },
+    "Animation": {
+        "w": 130,
+        "h": 130,
+        "fps": 5,
+        "destroy": false
+    },
+    "Drawable": {
+        "sprite": "ennemy",
+        "center": true
+    },
+    "Tag": {
+        "value": "ennemy"
+    },
+    "Health": {
+        "health": 3
+    },
+    "Script": {
+        "name": "libEnnemy"
+    }
+}

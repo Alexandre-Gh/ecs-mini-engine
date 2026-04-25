@@ -1,0 +1,10 @@
+{
+    "Position": {
+        "x": 800.0,
+        "y": 300.0
+    },
+    "Drawable": {
+        "sprite": "title",
+        "center": true
+    }
+}

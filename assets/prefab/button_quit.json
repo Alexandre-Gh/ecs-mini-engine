@@ -1,0 +1,18 @@
+{
+    "Position": {
+        "x": 700.0,
+        "y": 700.0
+    },
+    "Hitbox": {
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 80
+    },
+    "Drawable": {
+        "sprite": "button_quit"
+    },
+    "Script": {
+        "name": "libButtonQuit"
+    }
+}

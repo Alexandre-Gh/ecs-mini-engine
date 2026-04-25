@@ -1,0 +1,23 @@
+{
+    "Position": {
+        "x": 200.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "Hitbox": {
+        "x": 40,
+        "y": 0,
+        "w": 45,
+        "h": 1000
+    },
+    "Drawable": {
+        "sprite": "flag",
+        "center": false
+    },
+    "Tag": {
+        "value": "flag"
+    }
+}

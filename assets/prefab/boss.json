@@ -1,0 +1,32 @@
+{
+    "Position": {
+        "x": 1000.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": -300.0,
+        "y": 0.0
+    },
+    "Hitbox": {
+        "x": -80,
+        "y": -200,
+        "w": 120,
+        "h": 432
+    },
+    "Animation": {
+        "w": 204,
+        "h": 432,
+        "fps": 5,
+        "destroy": false
+    },
+    "Drawable": {
+        "sprite": "boss",
+        "center": true
+    },
+    "Tag": {
+        "value": "ennemy"
+    },
+    "Health": {
+        "health": 100
+    }
+}

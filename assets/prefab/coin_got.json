@@ -1,0 +1,16 @@
+{
+    "Position": {
+        "x": 0,
+        "y": 0
+    },
+    "Drawable": {
+        "sprite": "coin_got",
+        "center": true
+    },
+    "Animation": {
+        "w": 128,
+        "h": 128,
+        "fps": 3,
+        "destroy": true
+    }
+}

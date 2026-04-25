@@ -1,0 +1,21 @@
+{
+    "Position": {
+        "x": 200.0,
+        "y": 700.0
+    },
+    "Velocity": {
+        "x": 0,
+        "y": 0
+    },
+    "Hitbox": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 20
+    },
+    "Drawable": {
+        "sprite": "player4",
+        "center": true
+    },
+    "PlayerInput": {}
+}

@@ -1,0 +1,22 @@
+Here's how you can create a new shared object script (.so) for your project:
+
+1: Create a .hpp and .cpp of your new script (you can look at the example scripts in the ScriptSource folder at root)
+
+2: Code your new script as if you were creating a derivate of an abstract (Again, look at example files)
+
+3: Create a build directory here (cd build)
+
+4: Look at the CMake and edit project name and CPP file accordingly
+
+5: Compile the Cmake from the build directory (cmake .. && make)
+
+6: Grab the generated .so file in the lib/ folder inside the build folder
+
+7: Put it in the assets/script folder at root
+
+8: Add them to an object or a prefab using the "Script" like so:
+
+{
+    "Script": { "name": "fileName" }
+}
+

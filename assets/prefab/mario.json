@@ -1,0 +1,38 @@
+{
+    "Position": {
+        "x": 5,
+        "y": 9
+    },
+    "Velocity": {
+        "x": 0,
+        "y": 0
+    },
+    "Acceleration": {
+        "x": 0,
+        "y": 0
+    },
+    "Hitbox": {
+        "x": -32,
+        "y": -32,
+        "w": 64,
+        "h": 64
+    },
+    "Drawable": {
+        "sprite": "mario_walk",
+        "center": true
+    },
+    "Script": {
+        "name": "libMario"
+    },
+    "RigidBody": {
+        "gravityScale": 1,
+        "mass": 1,
+        "bounce": false
+    },
+    "Animation": {
+        "w": 64,
+        "h": 64,
+        "fps": 5,
+        "destroy": false
+    }
+}

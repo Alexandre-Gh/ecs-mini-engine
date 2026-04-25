@@ -1,0 +1,22 @@
+{
+    "Position": {
+        "x": 100.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": 700,
+        "y": 0
+    },
+    "Hitbox": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 20
+    },
+    "Drawable": {
+        "sprite": "bullet"
+    },
+    "Script": {
+        "name": "libBullet"
+    }
+}

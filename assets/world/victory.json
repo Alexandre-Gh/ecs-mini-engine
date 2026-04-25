@@ -1,0 +1,23 @@
+{
+  "name": "Victory",
+  "unit_metric": 1,
+  "entities": [
+    {
+      "prefab": "image_extendable",
+      "components": {
+        "Position": { "x": 0, "y": 0 },
+        "Drawable": { "sprite": "sky", "center": false },
+        "Animation": { "w": 10000, "h": 1000 }
+      }
+    },
+    {
+      "prefab": "button_play",
+      "components": {
+        "Position": { "x": -1000, "y": 0 }
+      }
+    },
+    {
+      "prefab": "auto_teleport"
+    }
+  ]
+}

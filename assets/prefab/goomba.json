@@ -1,0 +1,37 @@
+{
+    "Position": {
+        "x": 200,
+        "y": 500
+    },
+    "Velocity": {
+        "x": -100,
+        "y": 0
+    },
+    "Hitbox": {
+        "x": -32,
+        "y": -32,
+        "w": 64,
+        "h": 64
+    },
+    "Drawable": {
+        "sprite": "goomba_walk",
+        "center": true
+    },
+    "Tag": {
+        "value": "ennemy"
+    },
+    "RigidBody": {
+        "gravityScale": 100,
+        "mass": 10,
+        "bounce": false
+    },
+    "Animation": {
+        "w": 64,
+        "h": 64,
+        "fps": 30,
+        "destroy": false
+    },
+    "Script": {
+        "name": "libGoomba"
+    }
+}

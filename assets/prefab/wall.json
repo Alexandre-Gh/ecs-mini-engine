@@ -1,0 +1,31 @@
+{
+    "Position": {
+        "x": 200.0,
+        "y": 400.0
+    },
+    "Velocity": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "Hitbox": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+    },
+    "Drawable": {
+        "sprite": "ground",
+        "center": false
+    },
+    "RigidBody": {
+        "gravityScale": 0,
+        "mass": 1,
+        "bounce": true
+    },
+    "Animation": {
+        "w": 16,
+        "h": 16,
+        "fps": 60,
+        "destroy": false
+    }
+}

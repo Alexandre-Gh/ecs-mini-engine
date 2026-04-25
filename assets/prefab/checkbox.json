@@ -1,0 +1,22 @@
+{
+    "Position": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "Hitbox": {
+        "x": -32,
+        "y": -32,
+        "w": 64,
+        "h": 64
+    },
+    "Drawable": {
+        "sprite": "checkbox_off",
+        "center": true
+    },
+    "Script": {
+        "name": "libCheckbox"
+    },
+    "Tag": {
+        "value": "motion_sickness"
+    }
+}

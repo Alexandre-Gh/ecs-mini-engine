@@ -1,0 +1,137 @@
+{
+  "name": "TestWorld",
+  "entities": [
+    {
+      "prefab": "player"
+    },
+    {
+      "prefab": "powerup"
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 1000, "y": 550 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 2000, "y": 650 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 3000, "y": 450 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 4000, "y": 370 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 5000, "y": 740 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 6000, "y": 600 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 7000, "y": 320 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 8000, "y": 270 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 9000, "y": 460 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 10000, "y": 530 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 11000, "y": 300 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 12000, "y": 650 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 13000, "y": 200 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 14000, "y": 500 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 15000, "y": 600 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 16000, "y": 370 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 17000, "y": 550 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 18000, "y": 410 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 19000, "y": 680 }
+      }
+    },
+    {
+      "prefab": "ennemy",
+      "components": {
+        "Position": { "x": 20000, "y": 250 }
+      }
+    },
+    {
+      "prefab": "boss",
+      "components": {
+        "Position": { "x": 22000, "y": 450 }
+      }
+    }
+  ]
+}
